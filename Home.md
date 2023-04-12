@@ -279,6 +279,8 @@ $$
 
 ## LilWireframe
 
+![img/LilWireframeSample.gif](img/LilWireframeSample.gif)
+
 ### カスタム設定項目一覧
 
 | 項目名 | プロパティ名 | 説明 |
