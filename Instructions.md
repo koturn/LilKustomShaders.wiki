@@ -1,17 +1,21 @@
-LilKustomShaders
-================
+簡単な説明書
+============
 
 ## lilToonカスタムシェーダー一覧
 
 | シェーダー名 | 説明 |
 |-|-|
-| [LilCrossFade](Assets/koturn/LilCrossFade "Assets/koturn/LilCrossFade") | Texture2DArrayをメインテクスチャの代わりにクロスフェード表示させるシェーダー |
-| [LilEmissionWave](Assets/koturn/LilEmissionWave "Assets/koturn/LilEmissionWave") | オブジェクト座標，またはワールド座標空間でエミッションの波をスクロールするようにしたシェーダー |
-| [LilHueShift](Assets/koturn/LilHueShift "Assets/koturn/LilHueShift") | マスクで指定した領域の色相を時間経過で変化させることができるシェーダー |
-| [LilOptimized](Assets/koturn/LilOptimized "Assets/koturn/LilOptimized") | lilToonの本体処理で最適化できそうな箇所を最適化したものに置換したシェーダー．他のカスタムシェーダーはこのシェーダーを参照している． |
-| [LilRefProbe](Assets/koturn/LilRefProbe "Assets/koturn/LilRefProbe") | Reflection Probeをブレンドすることができるようにしたシェーダー |
-| [LilTextOverray](Assets/koturn/LilTextOverray "Assets/koturn/LilTextOverray") | poiyomiのText Overrayと同等の機能を提供するシェーダー．ワールド入室からの経過時間，フレームレート，ワールド座標だけではなく，AudioLinkから現在時間取得して表示することも可能 |
-| [LilWireframe](Assets/koturn/LilWireframe "Assets/koturn/LilWireframe") | エミッションによるワイヤフレームの各辺を時間経過によりバラバラに点滅表示させるシェーダー |
+| [LilCrossFade](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilCrossFade "Assets/koturn/LilCrossFade") | Texture2DArrayをメインテクスチャの代わりにクロスフェード表示させるシェーダー |
+| [LilEmissionWave](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilEmissionWave "Assets/koturn/LilEmissionWave") | オブジェクト座標，またはワールド座標空間でエミッションの波をスクロールするようにしたシェーダー |
+| [LilHueShift](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilHueShift "Assets/koturn/LilHueShift") | マスクで指定した領域の色相を時間経過で変化させることができるシェーダー |
+| [LilOptimized](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilOptimized "Assets/koturn/LilOptimized") | lilToonの本体処理で最適化できそうな箇所を最適化したものに置換したシェーダー．他のカスタムシェーダーはこのシェーダーを参照している． |
+| [LilRefProbe](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilRefProbe "Assets/koturn/LilRefProbe") | Reflection Probeをブレンドすることができるようにしたシェーダー |
+| [LilTextOverray](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilTextOverray "Assets/koturn/LilTextOverray") | poiyomiのText Overrayと同等の機能を提供するシェーダー．ワールド入室からの経過時間，フレームレート，ワールド座標だけではなく，AudioLinkから現在時間取得して表示することも可能 |
+| [LilWireframe](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilWireframe "Assets/koturn/LilWireframe") | エミッションによるワイヤフレームの各辺を時間経過によりバラバラに点滅表示させるシェーダー |
+
+## ダウンロード
+
+[リリースページ](https://github.com/koturn/LilKustomShaders/releases "Releases · koturn/LilKustomShaders")を参照してください．
 
 ## lilToonのカスタムシェーダーとは
 
@@ -87,8 +91,8 @@ Texture2DArrayはこのカスタムシェーダーに付属のエディタ拡張
 |-|-|-|
 | 色 | `_EmissionWaveColor` | エミッションの色 |
 | ノイズ振幅 | `_EmissionWaveNoiseAmp` | ノイズの幅．0より大きい値にすると電流のようなギザギザの波になる |
-| 時間スケール | `_EmissionWaveTimeScale` | 波の速度．0で移動しなくなる |
-| 時間位相 | `_EmissionWaveTimePhase` | 時間スケールが0のときの表示位置の調整に用いる |
+| 波の速度 | `_EmissionWaveSpeed` | 波の速度．0で移動しなくなる |
+| 初期位相 | `_EmissionWaveInitPhase` | 時間スケールが0のときの表示位置の調整に用いる |
 | 係数 | `_EmissionWaveParam` | 波の幅の調整に用いる．値が大きいほど波が鋭くなる（幅が狭くなる）． |
 | 位置の最小値 | `_EmissionPosMin` | 波がどこから伝播するかの値．再生しながら調整するとよい |
 | 位置の最大値 | `_EmissionPosMax` | 波がどこまで伝播するかの値．再生しながら調整するとよい |
@@ -124,7 +128,7 @@ $a$ は波そのものを拡げる・狭めるイメージ， $b$ は波の始�
 | 項目名 | プロパティ名 | 説明 |
 |-|-|-|
 | マスク | `_HsMask` | 色相変化させる領域のマスク |
-| 時間スケール | `_HsTimeScale` | 色相変化速度 |
+| 時間スケール | `_HsSpeed` | 色相変化速度 |
 
 ### マスクについて
 
@@ -281,7 +285,7 @@ $$
 |-|-|-|
 | 幅 | `_WireframeWidth` | ワイヤフレームの幅（割合）．割合なので0.0で非表示，1.0で完全に覆いつくす形になる． |
 | 色 / マスク | `_WireframeMaskAndColor` | ワイヤフレームの色とマスク．マスクで黒となっている領域はワイワフレームは描画されない． |
-| 色の色相のランダム化 | `_WireframeRandomizeColor` | チェックを付けるとワイヤフレームの辺ごとに色相がバラバラになる． |
+| 色相のランダム化 | `_WireframeRandomizeColor` | チェックを付けるとワイヤフレームの辺ごとに色相がバラバラになる． |
 | アニメーション周期（秒） | `_WireframeCycleTime` | アニメーションの周期． |
 | 発光減衰時間（秒） | `_WireframeDecayTime` | 1つのワイヤフレーム辺が発光してから消失するまでにかかる時間．Infinityを指定すると表示されたままになる． |
 
