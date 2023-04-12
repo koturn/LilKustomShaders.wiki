@@ -5,13 +5,13 @@
 
 | シェーダー名 | 説明 |
 |-|-|
-| [LilCrossFade](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilCrossFade "Assets/koturn/LilCrossFade") | Texture2DArrayをメインテクスチャの代わりにクロスフェード表示させるシェーダー |
-| [LilEmissionWave](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilEmissionWave "Assets/koturn/LilEmissionWave") | オブジェクト座標，またはワールド座標空間でエミッションの波をスクロールするようにしたシェーダー |
-| [LilHueShift](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilHueShift "Assets/koturn/LilHueShift") | マスクで指定した領域の色相を時間経過で変化させることができるシェーダー |
-| [LilOptimized](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilOptimized "Assets/koturn/LilOptimized") | lilToonの本体処理で最適化できそうな箇所を最適化したものに置換したシェーダー．他のカスタムシェーダーはこのシェーダーを参照している． |
-| [LilRefProbe](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilRefProbe "Assets/koturn/LilRefProbe") | Reflection Probeをブレンドすることができるようにしたシェーダー |
-| [LilTextOverray](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilTextOverray "Assets/koturn/LilTextOverray") | poiyomiのText Overrayと同等の機能を提供するシェーダー．ワールド入室からの経過時間，フレームレート，ワールド座標だけではなく，AudioLinkから現在時間取得して表示することも可能 |
-| [LilWireframe](https://github.com/koturn/LilKustomShaders/tree/main/Assets/koturn/LilWireframe "Assets/koturn/LilWireframe") | エミッションによるワイヤフレームの各辺を時間経過によりバラバラに点滅表示させるシェーダー |
+| [LilCrossFade](#lilcrossfade "Assets/koturn/LilCrossFade") | Texture2DArrayをメインテクスチャの代わりにクロスフェード表示させるシェーダー |
+| [LilEmissionWave](#lilemissionwave "Assets/koturn/LilEmissionWave") | オブジェクト座標，またはワールド座標空間でエミッションの波をスクロールするようにしたシェーダー |
+| [LilHueShift](#lilhueshift "Assets/koturn/LilHueShift") | マスクで指定した領域の色相を時間経過で変化させることができるシェーダー |
+| [LilOptimized](#liloptimized "Assets/koturn/LilOptimized") | lilToonの本体処理で最適化できそうな箇所を最適化したものに置換したシェーダー．他のカスタムシェーダーはこのシェーダーを参照している． |
+| [LilRefProbe](#lilrefprobe "Assets/koturn/LilRefProbe") | Reflection Probeをブレンドすることができるようにしたシェーダー |
+| [LilTextOverray](#liltextoverray "Assets/koturn/LilTextOverray") | poiyomiのText Overrayと同等の機能を提供するシェーダー．ワールド入室からの経過時間，フレームレート，ワールド座標だけではなく，AudioLinkから現在時間取得して表示することも可能 |
+| [LilWireframe](#lilwireframe "Assets/koturn/LilWireframe") | エミッションによるワイヤフレームの各辺を時間経過によりバラバラに点滅表示させるシェーダー |
 
 ## ダウンロード
 
