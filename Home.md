@@ -85,6 +85,9 @@ Texture2DArrayはこのカスタムシェーダーに付属のエディタ拡張
 
 ## LilEmissionWave
 
+![img/LilEmissionWave01.gif](img/LilEmissionWave01.gif)
+![img/LilEmissionWave02.gif](img/LilEmissionWave02.gif)
+
 ### カスタム設定項目一覧
 
 | 項目名 | プロパティ名 | 説明 |
