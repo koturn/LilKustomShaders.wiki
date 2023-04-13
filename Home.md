@@ -121,8 +121,15 @@ $$
 \left( \dfrac{1}{2} \cos af(t)\pi + \dfrac{1}{2} \right)^b
 $$
 
-$f(t)$ がワールド入室してからの経過時間，位置の最小値・最大値から計算された値であり，$a$ と $b$ が設定項目の係数に当たります．
+$f(t)$ がワールド入室してからの経過時間，位置の最小値・最大値から計算された値であり， $a$ と $b$ が設定項目の係数に当たります．
 $a$ は波そのものを拡げる・狭めるイメージ， $b$ は波の始点と終点を保ったまま波の勾配を急にする・緩やかにするイメージです．
+
+### 設定例
+
+下記の画像はそれぞれ最初に示したアニメーションGIF画像の設定です．
+
+![img/LilEmissionWaveConfig01.png](img/LilEmissionWaveConfig01.png)
+![img/LilEmissionWaveConfig02.png](img/LilEmissionWaveConfig02.png)
 
 ## LilHueShift
 
