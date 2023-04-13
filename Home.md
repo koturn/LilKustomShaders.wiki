@@ -133,6 +133,8 @@ $a$ は波そのものを拡げる・狭めるイメージ， $b$ は波の始�
 
 ## LilHueShift
 
+![img/LilHueShift01.gif](img/LilHueShift01.gif)
+
 ### カスタム設定項目一覧
 
 | 項目名 | プロパティ名 | 説明 |
