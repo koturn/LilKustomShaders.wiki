@@ -247,19 +247,19 @@ v'  \\
 1
 \end{pmatrix} =
 \begin{pmatrix}
-s\_x & 0    & 0  \\
-0    & s\_y & 0  \\
-0    & 0    & 1
+1 & 0 & t\_x  \\
+0 & 1 & t\_y  \\
+0 & 0 & 1
 \end{pmatrix}
 \begin{pmatrix}
 \cos \theta & -\sin \theta & 0  \\
 \sin \theta & \cos \theta  & 0  \\
-0             & 0              & 1
+0           & 0              & 1
 \end{pmatrix}
 \begin{pmatrix}
-1 & 0 & t\_x  \\
-0 & 1 & t\_y  \\
-0 & 0 & 1
+s\_x & 0    & 0  \\
+0    & s\_y & 0  \\
+0    & 0    & 1
 \end{pmatrix}
 \left(
 \begin{pmatrix}
