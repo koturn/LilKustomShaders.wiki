@@ -19,8 +19,7 @@
 
 ## lilToonのカスタムシェーダーとは
 
-lilToonは本体のシェーダーを変更することなく，処理を追加，または変更を行ったシェーダーを
-[別シェーダーとして簡単に作成できる](https://lilxyzw.github.io/lilToon/#/ja-jp/dev/custom_shader "lilToon カスタムシェーダーの作り方")ようになっています．
+lilToonは本体のシェーダーを変更することなく，処理を追加，または変更を行ったシェーダーを[別シェーダーとして簡単に作成できる](https://lilxyzw.github.io/lilToon/#/ja-jp/dev/custom_shader "lilToon カスタムシェーダーの作り方")ようになっています．
 これを活用して作成したのが本シェーダー群となります．
 
 
@@ -30,8 +29,8 @@ lilToonは本体のシェーダーを変更することなく，処理を追加�
     - unitypackage版，VCC版のどちらでも問題ありません
 2. 対象のカスタムシェーダーのunitypackageをインポートする
 
-本カスタムシェーダーはlilToon 1.3.7 を対象に作成・動作確認しております．
-少し古いバージョンでも問題なく動作するとは思いますが，うまく動かない場合はlilToon本体のアップデートをご検討ください．
+本カスタムシェーダーはlilToon 1.5.0 を対象に作成・動作確認しております．
+最新のバージョンまたは少し古いバージョンでも問題なく動作するとは思いますが，うまく動かない場合はlilToon本体のバージョン変更をご検討ください．
 
 
 ## シェーダー適用手順
@@ -40,13 +39,13 @@ lilToonは本体のシェーダーを変更することなく，処理を追加�
 
 マテリアルを選択し，右クリックで表示されるコンテキストメニューから
 
-koturn -> LilEmissionWave -> Convert material to custom shader
+koturn -> LilXXXXXXXX -> Convert material to custom shader
 
-を左クリックで実行してください．
+を左クリックで実行してください（LilXXXXXXXXはLilEmissionWaveやLilWireframeです）．
 
 ### UTS2の場合
 
-[lilMaterialConverter](https://github.com/lilxyzw/lilMaterialConverter)を用いてlilToonを適用し，前述の手順でカスタムシェーダーに変更してください．
+[lilMaterialConverter](https://github.com/lilxyzw/lilMaterialConverter)を用いてlilToonを適用した後，前述の手順でカスタムシェーダーに変更してください．
 （前述のツールはある程度よしなにUTS2の設定をlilToonに引き継ぐためのものです）
 
 ### その他の場合
@@ -63,7 +62,7 @@ koturn -> LilEmissionWave -> Convert material to custom shader
 
 マテリアルを選択し，右クリックで表示されるコンテキストメニューから
 
-koturn -> LilEmissionWave -> Convert material to original shader
+koturn -> LilXXXXXXXX -> Convert material to original shader
 
 を左クリックで実行してください．
 
@@ -144,19 +143,19 @@ $a$ は波そのものを拡げる・狭めるイメージ， $b$ は波の始�
 
 ### マスクについて
 
-マスクテクスチャは基本的に色相変化してほしい部分は白（RGB = (255, 255, 255)），変化してほしくない部分は黒（RGB = (0, 0, 0)）にするので問題ありません．
+マスクテクスチャは基本的に色相変化してほしい部分は白（RGB = (255, 255, 255)），変化してほしくない部分は黒（RGB = (0, 0, 0)）にしてください．
 
 実装詳細としては，マスクテクスチャはRチャンネルのみ参照しています．
 そのため，黒と赤のテクスチャにしても問題ありません．
 
 また，色相の変化度合いは下記の計算で算出されます．
-（R，色相値は0.0～1.0の値に正規化されています．色相の変化度合い1.0は0.0と同じ，すなわち変化なしで，1.5は0.5と等しくなります）
+（Rと色相値は0.0～1.0の値に正規化されています．色相の変化度合い1.0は0.0と同じ，すなわち変化なしで，1.5は0.5と等しくなります）
 
 $$
 \text{色相の変化度合い} = \text{マスクテクスチャのRの値} \times \text{時間スケール} \times \text{（ワールドに入室してからの経過時間）}
 $$
 
-そのため，マスクテクスチャ内で領域毎にRの濃度を異なるものにすることにより，領域毎に異なる色相変化速度になります．
+そのため，マスクテクスチャ内でRの濃度を異なるものにすることにより，ピクセル毎に異なる色相変化速度になります．
 
 
 ## LilOptimized
