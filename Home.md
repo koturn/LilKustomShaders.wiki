@@ -43,6 +43,9 @@ koturn -> LilXXXXXXXX -> Convert material to custom shader
 
 を左クリックで実行してください（LilXXXXXXXXはLilEmissionWaveやLilWireframeです）．
 
+![img/ContextMenu.png](img/ContextMenu.png "img/ContextMenu.png")
+
+
 ### UTS2の場合
 
 [lilMaterialConverter](https://github.com/lilxyzw/lilMaterialConverter)を用いてlilToonを適用した後，前述の手順でカスタムシェーダーに変更してください．
