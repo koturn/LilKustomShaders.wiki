@@ -87,8 +87,8 @@ Texture2DArrayはこのカスタムシェーダーに付属のエディタ拡張
 
 ## LilEmissionWave
 
-![img/LilEmissionWave01.gif](img/LilEmissionWave01.gif)
-![img/LilEmissionWave02.gif](img/LilEmissionWave02.gif)
+![img/LilEmissionWave01.gif](img/LilEmissionWave01.gif "img/LilEmissionWave01.gif")
+![img/LilEmissionWave02.gif](img/LilEmissionWave02.gif "img/LilEmissionWave02.gif")
 
 ### カスタム設定項目一覧
 
@@ -130,12 +130,12 @@ $a$ は波そのものを拡げる・狭めるイメージ， $b$ は波の始�
 
 下記の画像はそれぞれ最初に示したアニメーションGIF画像の設定です．
 
-![img/LilEmissionWaveConfig01.png](img/LilEmissionWaveConfig01.png)
-![img/LilEmissionWaveConfig02.png](img/LilEmissionWaveConfig02.png)
+![img/LilEmissionWaveConfig01.png](img/LilEmissionWaveConfig01.png "img/LilEmissionWaveConfig01.png")
+![img/LilEmissionWaveConfig02.png](img/LilEmissionWaveConfig02.png "img/LilEmissionWaveConfig02.png")
 
 ## LilHueShift
 
-![img/LilHueShift01.gif](img/LilHueShift01.gif)
+![img/LilHueShift01.gif](img/LilHueShift01.gif "img/LilHueShift01.gif")
 
 ### カスタム設定項目一覧
 
