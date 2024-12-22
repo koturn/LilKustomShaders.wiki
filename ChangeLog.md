@@ -1,0 +1,28 @@
+Change Log
+==========
+
+## v1.1.4
+
+- LilOptimizedのNDMFプラグインを実装
+- LilEmissionWaveで4色までの波の色と乗算カラーをサポート
+- LilCrossFadeでアトラステクスチャをサポート
+- "Convert material to custom shader" と "Convert material to original shader" メニュー実行時にマテリアルバリアントは対象外とするように修正
+- LilVisibilityへの `package.json` の追漏れに対応
+- `FakeShadow` 指定時に `lil_override.hlsl` でコンパイルエラーが発生する問題を修正
+
+## v1.1.3
+
+- 各カスタムシェーダーにインクルードリゾルバファイルを再生成するメニューを追加
+- 各カスタムシェーダーのインスペクタで "Custom Shader" ではなく，そのカスタムシェーダー名を表示するように変更
+- 下記4つの本体側シェーダーとの対応誤り（本体側シェーダーの名称誤り）を修正
+    1. `*/[Optional] OutlineOnly/Cutout`
+    2. `*/[Optional] OutlineOnly/Transparent`
+    3. `*/[Optional] FurOnly/Transparent`
+    4. `*/[Optional] FakeShadow`
+- LilWireframeで下記3点の問題に対応
+    1. ファーシェーダ指定時にコンパイルエラー: X8000 が発生する問題を修正
+    2. 本体側の "LightMode = Never" のダミーのパスでコンパイルエラーが発生する問題に対応
+    3. LilWireframeにおいて， multi版のシェーダーでコンパイル警告が出ていた問題に対応
+- "Refrash shader cache" 実行時にカスタムシェーダーの再インポート後に本体シェーダーを再インポートするように変更
+- "Convert material to custom shader" と "Convert material to original shader" メニューのバリデーション処理を高速化
+- 各カスタムシェーダーのasmdefファイルで "Auto Referenced" をオフに変更
