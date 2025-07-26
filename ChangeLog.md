@@ -1,6 +1,13 @@
 Change Log
 ==========
 
+## v1.2.0
+
+- lilToon 2.1.2 対応
+    - lilToon 2.0.0 の暗号化機能削除に伴う `lil_vert_encryption.hlsl` のインクルードリゾルバファイル生成を除去
+- DLL名とアセンブリ名を変更
+- typoを修正: LilTextOverray -> LilTextOverlay
+
 ## v1.1.4
 
 - LilOptimizedのNDMFプラグインを実装
