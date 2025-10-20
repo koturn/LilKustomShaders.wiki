@@ -25,6 +25,14 @@
 - `Assets/koturn/LilWireframe/package.json`
 - `Assets/koturn/Tools/LilKustomShaders/Editor/AssemblyInfo.cs`
 
+下記コマンドで一括変更できる（誤った箇所まで置換されていないか注意）．
+※1.2.0から1.2.1に変更する例．
+
+```shell
+find . -name 'AssemblyInfo.cs' -o -name 'package.json' | xargs sed -e 's/1\.2\.0/1\.2\.1/g' -i
+find . -name -name 'package.json' | xargs sed -e 's/#120/#121/g' -i
+```
+
 ### unitypackage と VPM用zipファイルの作成
 
 Export用ツールとして `Assets/koturn/Tools/LilKustomShaders/Editor/ExportMenu.cs` を用意している．
