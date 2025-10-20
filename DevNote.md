@@ -42,7 +42,7 @@ koturn > Tool > LilKustomShader > Export Package
 ついでにディレクトリエントリも除外しておく．
 
 ```
-$ zip -9 -j -x '*.meta' -r /tmp/TemplateAll.zip TemplateAll/
+$ zip -9 -D -x '*.meta' -r /tmp/TemplateAll.zip TemplateAll/
 ```
 
 ## その他
