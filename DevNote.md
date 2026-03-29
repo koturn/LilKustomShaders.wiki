@@ -30,7 +30,7 @@
 
 ```shell
 find . -name 'AssemblyInfo.cs' -o -name 'package.json' | xargs sed -e 's/1\.2\.0/1\.2\.1/g' -i
-find . -name -name 'package.json' | xargs sed -e 's/#120/#121/g' -i
+find . -name 'package.json' | xargs sed -i -e 's/#v120/#v121/g'
 ```
 
 ### unitypackage と VPM用zipファイルの作成
