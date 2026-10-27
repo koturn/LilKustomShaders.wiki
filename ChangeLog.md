@@ -1,9 +1,20 @@
 Change Log
 ==========
 
+## v1.2.3
+
+- LilOptimized.NDMFが非破壊操作になっていなかった問題を修正
+- LilHueShiftで時間ソースに依らず，常に経過時間を使用していた問題を修正
+- `ltsmulti_o` （MultiシェーダーのOutlineバリエーション）のレンダーキューの誤りを修正 ([lilxyzw/lilToon#435](https://github.com/lilxyzw/lilToon/pull/435 "fix: Correct RenderQueue value for multi outline shader by SafariMonkey · Pull Request #435 · lilxyzw/lilToon"))
+- メニューアイテムのバリデーションメソッドで，マテリアルバリアントを検出してもログを出力しないように修正
+- package.jsonに下記セクションを追加
+    - `dependencies`
+    - `author`
+    - `vpmDependencies`
+
 ## v1.2.2
 
-- LilPolygonBurstを追加
+- LilPolygonBursLilPolygonBurstを追加tを追加
 - 経過時間によるアニメーションの時間ソースとして，Fake TimeとVRChatの時刻変数を選択できるように改善
 - 言語ファイルに韓国語，中国語（簡体字），中国語（繁体字）を追加
 - LilWireFrameがLinuxでコンパイルできなかった問題を修正
@@ -11,7 +22,9 @@ Change Log
 
 ## v1.2.1
 
+- プロパティの検索に対応
 - インスペクタの言語ファイルを描画の度に行うのではなく，必要時（初回または言語切り替え時など）のみに行うように変更
+- URPとHDRPのSubshaderがlilToon本体と同じバリエーションを利用するように修正
 
 ## v1.2.0
 
